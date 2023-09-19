@@ -1,6 +1,6 @@
 Welcome to the Paradoxical wiki!
 
-The wiki contains nifty tricks and tips, as well as detailed explanations, and guides on how to use Paradoxical, the Content Mod Creator.
+The wiki contains nifty tricks and tips, as well as detailed explanations, and guides on how to use Paradoxical.
 
 # What
 
